@@ -91,8 +91,3 @@ Toda chamada que altera dados precisa do cabeçalho `X-Sobrou`.
 - Uma moeda só (real).
 - Próximos passos: login com Spring Security, transferência entre contas e instalação como app no celular.
 
-## Inspiração
-
-A ideia de um controle financeiro com Java, React e lançamento rápido por texto, e o visual escuro com
-destaque em verde-limão, vieram do [Money Flow, de guithepc](https://github.com/guithepc/money-flow).
-O Sobrou foi escrito do zero, com código e logo próprios, e segue outro caminho: a cota do dia e o simulador de compra.
