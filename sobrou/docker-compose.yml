@@ -1,0 +1,14 @@
+# Só para quem quiser usar PostgreSQL no lugar do banco em arquivo.
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: sobrou
+      POSTGRES_USER: sobrou
+      POSTGRES_PASSWORD: sobrou   # senha só para uso local
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - banco:/var/lib/postgresql/data
+volumes:
+  banco:
