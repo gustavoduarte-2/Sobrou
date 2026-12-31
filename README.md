@@ -87,9 +87,4 @@ cd ../frontend && npm test
 
 Toda chamada que altera dados precisa do cabeçalho `X-Sobrou`.
 
-## Limites desta versão
-
-- Não tem login: é para uma pessoa, no próprio computador, e o servidor só aceita conexões locais. Não publique na internet assim.
-- Uma moeda só (real).
-- Próximos passos: login com Spring Security, transferência entre contas e instalação como app no celular.
 
